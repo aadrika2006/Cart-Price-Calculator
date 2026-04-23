@@ -1,18 +1,37 @@
-# Task 4 — Cart Price Calculator
+# Cart Price Calculator
 
-This project calculates the total price of items in a cart using Express.js.
+## Overview
+
+Cart Price Calculator is a simple Express.js-based API project that calculates the total price of items in a shopping cart. It accepts a list of cart items through a POST request and returns the computed total based on item price and quantity.
+
+This project is useful for understanding how to build REST APIs with Express.js, handle JSON request bodies, validate structured input, and perform server-side calculations in a clean and practical way.
 
 ---
 
-## 📌 API Route
+## Features
 
-### POST `/cart/total`
+- Built using Express.js
+- Accepts cart item data in JSON format
+- Calculates total cart value using price and quantity
+- Returns structured JSON response
+- Simple and easy-to-understand project structure
+- Suitable for beginners learning backend development and API design
 
-#### Request Example
-json
-{
-  "items": [
-    { "name": "Pen", "price": 10, "qty": 3 },
-    { "name": "Notebook", "price": 40, "qty": 2 }
-  ]
-}
+---
+
+## Tech Stack
+
+- Node.js
+- Express.js
+- JavaScript
+
+---
+
+## Project Structure
+
+```bash
+cart-price-calculator/
+│── node_modules/
+│── package.json
+│── package-lock.json
+│── server.js
